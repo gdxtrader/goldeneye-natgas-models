@@ -1,0 +1,590 @@
+{
+ "method": "HDD weight = state share of 2021-2025 avg EIA residential+commercial gas deliveries; CDD weight = state share of gas delivered to electric power (power burn). Each state split across representative airport points.",
+ "points": [
+  {
+   "name": "Birmingham",
+   "state": "Alabama",
+   "station": "USW00013876",
+   "lat": 33.5656,
+   "lon": -86.745,
+   "weight": 0.006896,
+   "powerWeight": 0.035361
+  },
+  {
+   "name": "Phoenix",
+   "state": "Arizona",
+   "station": "USW00023183",
+   "lat": 33.4278,
+   "lon": -112.0039,
+   "weight": 0.009558,
+   "powerWeight": 0.030562
+  },
+  {
+   "name": "Little Rock",
+   "state": "Arkansas",
+   "station": "USW00013963",
+   "lat": 34.7272,
+   "lon": -92.2389,
+   "weight": 0.010438,
+   "powerWeight": 0.014155
+  },
+  {
+   "name": "Los Angeles",
+   "state": "California",
+   "station": "USW00023174",
+   "lat": 33.9381,
+   "lon": -118.3889,
+   "weight": 0.039186,
+   "powerWeight": 0.021352
+  },
+  {
+   "name": "San Francisco",
+   "state": "California",
+   "station": "USW00023234",
+   "lat": 37.6197,
+   "lon": -122.3647,
+   "weight": 0.026124,
+   "powerWeight": 0.014235
+  },
+  {
+   "name": "Sacramento",
+   "state": "California",
+   "station": "USW00023232",
+   "lat": 38.5069,
+   "lon": -121.495,
+   "weight": 0.02177,
+   "powerWeight": 0.011862
+  },
+  {
+   "name": "Denver",
+   "state": "Colorado",
+   "station": "USW00003017",
+   "lat": 39.8328,
+   "lon": -104.6575,
+   "weight": 0.02419,
+   "powerWeight": 0.010537
+  },
+  {
+   "name": "Hartford",
+   "state": "Connecticut",
+   "station": "USW00014740",
+   "lat": 41.9381,
+   "lon": -72.6825,
+   "weight": 0.013136,
+   "powerWeight": 0.013375
+  },
+  {
+   "name": "Wilmington",
+   "state": "Delaware",
+   "station": "USW00013781",
+   "lat": 39.6728,
+   "lon": -75.6008,
+   "weight": 0.002794,
+   "powerWeight": 0.002266
+  },
+  {
+   "name": "Washington DC",
+   "state": "District of Columbia",
+   "station": "USW00013743",
+   "lat": 38.8483,
+   "lon": -77.0342,
+   "weight": 0.003226,
+   "powerWeight": 0.0
+  },
+  {
+   "name": "Miami",
+   "state": "Florida",
+   "station": "USW00012839",
+   "lat": 25.7906,
+   "lon": -80.3164,
+   "weight": 0.003166,
+   "powerWeight": 0.033303
+  },
+  {
+   "name": "Orlando",
+   "state": "Florida",
+   "station": "USW00012815",
+   "lat": 28.4339,
+   "lon": -81.325,
+   "weight": 0.003166,
+   "powerWeight": 0.033303
+  },
+  {
+   "name": "Tampa",
+   "state": "Florida",
+   "station": "USW00012842",
+   "lat": 27.9619,
+   "lon": -82.5403,
+   "weight": 0.004221,
+   "powerWeight": 0.044403
+  },
+  {
+   "name": "Atlanta",
+   "state": "Georgia",
+   "station": "USW00013874",
+   "lat": 33.63,
+   "lon": -84.4417,
+   "weight": 0.023083,
+   "powerWeight": 0.033065
+  },
+  {
+   "name": "Boise",
+   "state": "Idaho",
+   "station": "USW00024131",
+   "lat": 43.5667,
+   "lon": -116.2406,
+   "weight": 0.007064,
+   "powerWeight": 0.003551
+  },
+  {
+   "name": "Chicago",
+   "state": "Illinois",
+   "station": "USW00094846",
+   "lat": 41.995,
+   "lon": -87.9336,
+   "weight": 0.064397,
+   "powerWeight": 0.01281
+  },
+  {
+   "name": "Springfield IL",
+   "state": "Illinois",
+   "station": "USW00093822",
+   "lat": 39.8447,
+   "lon": -89.6839,
+   "weight": 0.011364,
+   "powerWeight": 0.002261
+  },
+  {
+   "name": "Indianapolis",
+   "state": "Indiana",
+   "station": "USW00093819",
+   "lat": 39.7075,
+   "lon": -86.2803,
+   "weight": 0.027866,
+   "powerWeight": 0.020287
+  },
+  {
+   "name": "Des Moines",
+   "state": "Iowa",
+   "station": "USW00014933",
+   "lat": 41.5339,
+   "lon": -93.6531,
+   "weight": 0.014261,
+   "powerWeight": 0.004565
+  },
+  {
+   "name": "Wichita",
+   "state": "Kansas",
+   "station": "USW00003928",
+   "lat": 37.6544,
+   "lon": -97.4425,
+   "weight": 0.012697,
+   "powerWeight": 0.00282
+  },
+  {
+   "name": "Louisville",
+   "state": "Kentucky",
+   "station": "USW00093821",
+   "lat": 38.1811,
+   "lon": -85.7392,
+   "weight": 0.010247,
+   "powerWeight": 0.010335
+  },
+  {
+   "name": "New Orleans",
+   "state": "Louisiana",
+   "station": "USW00012916",
+   "lat": 29.9933,
+   "lon": -90.2511,
+   "weight": 0.007829,
+   "powerWeight": 0.029514
+  },
+  {
+   "name": "Portland ME",
+   "state": "Maine",
+   "station": "USW00014764",
+   "lat": 43.6497,
+   "lon": -70.3003,
+   "weight": 0.001522,
+   "powerWeight": 0.002415
+  },
+  {
+   "name": "Baltimore",
+   "state": "Maryland",
+   "station": "USW00093721",
+   "lat": 39.1667,
+   "lon": -76.6833,
+   "weight": 0.018349,
+   "powerWeight": 0.008433
+  },
+  {
+   "name": "Boston",
+   "state": "Massachusetts",
+   "station": "USW00014739",
+   "lat": 42.3606,
+   "lon": -71.0106,
+   "weight": 0.028038,
+   "powerWeight": 0.009304
+  },
+  {
+   "name": "Detroit",
+   "state": "Michigan",
+   "station": "USW00094847",
+   "lat": 42.2314,
+   "lon": -83.3308,
+   "weight": 0.040955,
+   "powerWeight": 0.020313
+  },
+  {
+   "name": "Grand Rapids",
+   "state": "Michigan",
+   "station": "USW00094860",
+   "lat": 42.8939,
+   "lon": -85.5447,
+   "weight": 0.017552,
+   "powerWeight": 0.008706
+  },
+  {
+   "name": "Minneapolis",
+   "state": "Minnesota",
+   "station": "USW00014922",
+   "lat": 44.8831,
+   "lon": -93.2289,
+   "weight": 0.02994,
+   "powerWeight": 0.007388
+  },
+  {
+   "name": "Jackson",
+   "state": "Mississippi",
+   "station": "USW00003940",
+   "lat": 32.3197,
+   "lon": -90.0778,
+   "weight": 0.005013,
+   "powerWeight": 0.031768
+  },
+  {
+   "name": "St. Louis",
+   "state": "Missouri",
+   "station": "USW00013994",
+   "lat": 38.7525,
+   "lon": -90.3736,
+   "weight": 0.011991,
+   "powerWeight": 0.003649
+  },
+  {
+   "name": "Kansas City",
+   "state": "Missouri",
+   "station": "USW00003947",
+   "lat": 39.2972,
+   "lon": -94.7306,
+   "weight": 0.007994,
+   "powerWeight": 0.002433
+  },
+  {
+   "name": "Billings",
+   "state": "Montana",
+   "station": "USW00024033",
+   "lat": 45.8069,
+   "lon": -108.5422,
+   "weight": 0.005877,
+   "powerWeight": 0.000736
+  },
+  {
+   "name": "Omaha",
+   "state": "Nebraska",
+   "station": "USW00014942",
+   "lat": 41.3103,
+   "lon": -95.8992,
+   "weight": 0.008608,
+   "powerWeight": 0.001073
+  },
+  {
+   "name": "Las Vegas",
+   "state": "Nevada",
+   "station": "USW00023169",
+   "lat": 36.0719,
+   "lon": -115.1633,
+   "weight": 0.0096,
+   "powerWeight": 0.014548
+  },
+  {
+   "name": "Concord",
+   "state": "New Hampshire",
+   "station": "USW00014745",
+   "lat": 43.1953,
+   "lon": -71.5011,
+   "weight": 0.002129,
+   "powerWeight": 0.002633
+  },
+  {
+   "name": "Newark",
+   "state": "New Jersey",
+   "station": "USW00014734",
+   "lat": 40.6825,
+   "lon": -74.1694,
+   "weight": 0.047566,
+   "powerWeight": 0.018732
+  },
+  {
+   "name": "Albuquerque",
+   "state": "New Mexico",
+   "station": "USW00023050",
+   "lat": 35.0419,
+   "lon": -106.6156,
+   "weight": 0.00794,
+   "powerWeight": 0.007758
+  },
+  {
+   "name": "New York City",
+   "state": "New York",
+   "station": "USW00094728",
+   "lat": 40.7789,
+   "lon": -73.9692,
+   "weight": 0.06341,
+   "powerWeight": 0.027124
+  },
+  {
+   "name": "Buffalo",
+   "state": "New York",
+   "station": "USW00014733",
+   "lat": 42.9486,
+   "lon": -78.7369,
+   "weight": 0.013588,
+   "powerWeight": 0.005812
+  },
+  {
+   "name": "Albany",
+   "state": "New York",
+   "station": "USW00014735",
+   "lat": 42.7431,
+   "lon": -73.8092,
+   "weight": 0.013588,
+   "powerWeight": 0.005812
+  },
+  {
+   "name": "Charlotte",
+   "state": "North Carolina",
+   "station": "USW00013881",
+   "lat": 35.2236,
+   "lon": -80.9553,
+   "weight": 0.008221,
+   "powerWeight": 0.016602
+  },
+  {
+   "name": "Raleigh",
+   "state": "North Carolina",
+   "station": "USW00013722",
+   "lat": 35.8922,
+   "lon": -78.7819,
+   "weight": 0.008221,
+   "powerWeight": 0.016602
+  },
+  {
+   "name": "Fargo",
+   "state": "North Dakota",
+   "station": "USW00014914",
+   "lat": 46.9253,
+   "lon": -96.8111,
+   "weight": 0.003576,
+   "powerWeight": 0.001776
+  },
+  {
+   "name": "Cleveland",
+   "state": "Ohio",
+   "station": "USW00014820",
+   "lat": 41.4131,
+   "lon": -81.86,
+   "weight": 0.02221,
+   "powerWeight": 0.016333
+  },
+  {
+   "name": "Columbus",
+   "state": "Ohio",
+   "station": "USW00014821",
+   "lat": 39.9914,
+   "lon": -82.8808,
+   "weight": 0.019434,
+   "powerWeight": 0.014291
+  },
+  {
+   "name": "Cincinnati",
+   "state": "Ohio",
+   "station": "USW00093814",
+   "lat": 39.0431,
+   "lon": -84.6717,
+   "weight": 0.013881,
+   "powerWeight": 0.010208
+  },
+  {
+   "name": "Oklahoma City",
+   "state": "Oklahoma",
+   "station": "USW00013967",
+   "lat": 35.3889,
+   "lon": -97.6006,
+   "weight": 0.012869,
+   "powerWeight": 0.025591
+  },
+  {
+   "name": "Portland OR",
+   "state": "Oregon",
+   "station": "USW00024229",
+   "lat": 45.5908,
+   "lon": -122.6003,
+   "weight": 0.009501,
+   "powerWeight": 0.012412
+  },
+  {
+   "name": "Philadelphia",
+   "state": "Pennsylvania",
+   "station": "USW00013739",
+   "lat": 39.8683,
+   "lon": -75.2311,
+   "weight": 0.028864,
+   "powerWeight": 0.044791
+  },
+  {
+   "name": "Pittsburgh",
+   "state": "Pennsylvania",
+   "station": "USW00094823",
+   "lat": 40.4847,
+   "lon": -80.2144,
+   "weight": 0.019242,
+   "powerWeight": 0.02986
+  },
+  {
+   "name": "Providence",
+   "state": "Rhode Island",
+   "station": "USW00014765",
+   "lat": 41.7219,
+   "lon": -71.4325,
+   "weight": 0.003721,
+   "powerWeight": 0.004961
+  },
+  {
+   "name": "Columbia SC",
+   "state": "South Carolina",
+   "station": "USW00013883",
+   "lat": 33.9486,
+   "lon": -81.1186,
+   "weight": 0.007464,
+   "powerWeight": 0.014365
+  },
+  {
+   "name": "Sioux Falls",
+   "state": "South Dakota",
+   "station": "USW00014944",
+   "lat": 43.5878,
+   "lon": -96.7289,
+   "weight": 0.00317,
+   "powerWeight": 0.001273
+  },
+  {
+   "name": "Nashville",
+   "state": "Tennessee",
+   "station": "USW00013897",
+   "lat": 36.1189,
+   "lon": -86.6892,
+   "weight": 0.015938,
+   "powerWeight": 0.009041
+  },
+  {
+   "name": "Dallas",
+   "state": "Texas",
+   "station": "USW00003927",
+   "lat": 32.8978,
+   "lon": -97.0189,
+   "weight": 0.022702,
+   "powerWeight": 0.069418
+  },
+  {
+   "name": "Houston",
+   "state": "Texas",
+   "station": "USW00012960",
+   "lat": 29.98,
+   "lon": -95.36,
+   "weight": 0.02018,
+   "powerWeight": 0.061705
+  },
+  {
+   "name": "San Antonio",
+   "state": "Texas",
+   "station": "USW00012921",
+   "lat": 29.5442,
+   "lon": -98.4839,
+   "weight": 0.007567,
+   "powerWeight": 0.023139
+  },
+  {
+   "name": "Salt Lake City",
+   "state": "Utah",
+   "station": "USW00024127",
+   "lat": 40.7781,
+   "lon": -111.9694,
+   "weight": 0.014947,
+   "powerWeight": 0.006607
+  },
+  {
+   "name": "Burlington",
+   "state": "Vermont",
+   "station": "USW00014742",
+   "lat": 44.4683,
+   "lon": -73.15,
+   "weight": 0.001356,
+   "powerWeight": 0.0
+  },
+  {
+   "name": "Richmond",
+   "state": "Virginia",
+   "station": "USW00013740",
+   "lat": 37.505,
+   "lon": -77.3203,
+   "weight": 0.009408,
+   "powerWeight": 0.015727
+  },
+  {
+   "name": "Dulles",
+   "state": "Virginia",
+   "station": "USW00093738",
+   "lat": 38.9408,
+   "lon": -77.4636,
+   "weight": 0.009408,
+   "powerWeight": 0.015727
+  },
+  {
+   "name": "Seattle",
+   "state": "Washington",
+   "station": "USW00024233",
+   "lat": 47.4444,
+   "lon": -122.3139,
+   "weight": 0.018234,
+   "powerWeight": 0.009168
+  },
+  {
+   "name": "Charleston WV",
+   "state": "West Virginia",
+   "station": "USW00013866",
+   "lat": 38.3794,
+   "lon": -81.59,
+   "weight": 0.005726,
+   "powerWeight": 0.002027
+  },
+  {
+   "name": "Milwaukee",
+   "state": "Wisconsin",
+   "station": "USW00014839",
+   "lat": 42.955,
+   "lon": -87.9044,
+   "weight": 0.030538,
+   "powerWeight": 0.013865
+  },
+  {
+   "name": "Cheyenne",
+   "state": "Wyoming",
+   "station": "USW00024018",
+   "lat": 41.1519,
+   "lon": -104.8061,
+   "weight": 0.003278,
+   "powerWeight": 0.001953
+  }
+ ]
+}
