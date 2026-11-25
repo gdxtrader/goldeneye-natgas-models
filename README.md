@@ -27,7 +27,7 @@ Only the 2 m temperature message is downloaded from each file (HTTP byte range f
   run-to-run change is the signal; treat sub-2 GWDD moves as noise.
 
 ## Schedule
-`.github/workflows/update.yml` runs every 2 hours (`40 */2 * * *` UTC). New runs are typically ready 4–8 h after the
+`.github/workflows/update.yml` runs every 4 hours (`40 */4 * * *` UTC). New runs are typically ready 4–8 h after the
 cycle time (GFS ~4 h, GEFS ~5.5 h, AIFS ~6 h, IFS ~7–8 h). No secrets; the dashboard reads
 `https://raw.githubusercontent.com/<owner>/<repo>/main/feed/natgas-models.json` (set as `NATGAS_FEED_URL` in the Worker's `wrangler.jsonc` vars).
 
