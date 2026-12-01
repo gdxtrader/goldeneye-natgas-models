@@ -6,6 +6,14 @@ on:
   schedule:
     - cron: '40 */4 * * *'
   workflow_dispatch: {}
+  # Temporary: this repo's GitHub App token cannot create workflow_dispatch
+  # events (needs actions=write). A path-filtered push starts one run and does
+  # not retrigger when the job commits feed/ and history/.
+  push:
+    paths:
+      - '.github/workflows/update.yml'
+      - 'compute.py'
+      - 'requirements.txt'
 permissions:
   contents: write
 concurrency:
